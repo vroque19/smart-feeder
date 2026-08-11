@@ -1,0 +1,7 @@
+CompileFlags:
+  # arm-none-eabi-gcc flags that clang doesn't understand — drop them so
+  # clangd doesn't spam "unknown argument" diagnostics.
+  Remove:
+    - -fsingle-precision-constant
+    - -fno-isolate-erroneous-paths-dereference
+    - -Wa,*

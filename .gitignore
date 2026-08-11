@@ -1,0 +1,9 @@
+*.o
+*.launch
+*.env
+/build
+/.vscode
+.cproject
+.project
+.settings
+compile_commands.json
